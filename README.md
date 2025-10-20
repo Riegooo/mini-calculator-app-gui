@@ -31,10 +31,3 @@ Make sure you have **Python 3.8+** installed on your system.
    ```bash
    python main.py
    ```
-
----
-
-##  Tech Stack
-
-* **Python** 
-* **Tkinter** for GUI
